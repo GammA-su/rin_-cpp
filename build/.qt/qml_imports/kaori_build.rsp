@@ -1,0 +1,15 @@
+-rootPath
+/home/alpahos/1to/rin_cpp
+-cmake-output
+-output-file
+/home/alpahos/1to/rin_cpp/build/.qt/qml_imports/kaori_build.cmake
+-importPath
+/home/alpahos/1to/rin_cpp/build
+-importPath
+/home/alpahos/1to/rin_cpp/build/Kaori
+-importPath
+/usr/lib/qt6/qml
+-qrcFiles
+/home/alpahos/1to/rin_cpp/build/.qt/rcc/qmake_Kaori.qrc
+/home/alpahos/1to/rin_cpp/build/.qt/rcc/kaori_raw_qml_0.qrc
+/home/alpahos/1to/rin_cpp/build/.qt/rcc/kaori_raw_res_0.qrc

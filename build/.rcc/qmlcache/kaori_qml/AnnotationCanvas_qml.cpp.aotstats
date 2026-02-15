@@ -1,0 +1,47 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 31,
+                            "durationMicroseconds": 0,
+                            "functionName": "annotations",
+                            "line": 7,
+                            "message": "Cannot access value for name appController"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 0,
+                            "functionName": "onAnnotationsChanged",
+                            "line": 9,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 14,
+                            "durationMicroseconds": 22000,
+                            "functionName": "onPaint",
+                            "line": 11,
+                            "message": "Cannot load property length from (component in /home/alpahos/1to/rin_cpp/qml/AnnotationCanvas.qml)::annotations with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 19,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 5,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/home/alpahos/1to/rin_cpp/qml/AnnotationCanvas.qml"
+                }
+            ],
+            "moduleId": "Kaori(kaori)"
+        }
+    ]
+}

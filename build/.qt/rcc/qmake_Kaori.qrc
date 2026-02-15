@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/Kaori">
+    <file alias="qmldir">/home/alpahos/1to/rin_cpp/build/Kaori/qmldir</file>
+  </qresource>
+</RCC>
+

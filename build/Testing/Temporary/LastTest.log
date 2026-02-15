@@ -1,0 +1,26 @@
+Start testing: Feb 11 18:33 CET
+----------------------------------------------------------
+1/1 Testing: filesystem_reader
+1/1 Test: filesystem_reader
+Command: "/home/alpahos/1to/rin_cpp/build/tests/test_filesystem_reader"
+Directory: /home/alpahos/1to/rin_cpp/build/tests
+"filesystem_reader" start time: Feb 11 18:33 CET
+Output:
+----------------------------------------------------------
+********* Start testing of FileSystemReaderTest *********
+Config: Using QtTest library 6.10.2, Qt 6.10.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 15.2.1 20260103), garuda unknown
+PASS   : FileSystemReaderTest::initTestCase()
+PASS   : FileSystemReaderTest::readFileReturnsContent()
+PASS   : FileSystemReaderTest::readFileLinesReturnsRange()
+PASS   : FileSystemReaderTest::cleanupTestCase()
+Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 1ms
+********* Finished testing of FileSystemReaderTest *********
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"filesystem_reader" end time: Feb 11 18:33 CET
+"filesystem_reader" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Feb 11 18:33 CET

@@ -1,0 +1,67 @@
+{
+    "classes": [
+        {
+            "className": "FileSystemReader",
+            "lineNumber": 6,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "path",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 11,
+                    "name": "readFile",
+                    "returnType": "QVariantMap"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "path",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 12,
+                    "name": "fileExists",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "path",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "startLine",
+                            "type": "int"
+                        },
+                        {
+                            "name": "endLine",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 13,
+                    "name": "readFileLines",
+                    "returnType": "QVariantMap"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "FileSystemReader",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "FileSystemReader.h",
+    "outputRevision": 69
+}

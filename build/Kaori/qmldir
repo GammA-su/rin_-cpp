@@ -1,0 +1,13 @@
+module Kaori
+typeinfo kaori.qmltypes
+prefer :/qt/qml/Kaori/
+Main 1.0 qml/Main.qml
+CharacterView 1.0 qml/CharacterView.qml
+AnnotationCanvas 1.0 qml/AnnotationCanvas.qml
+AnswerPanel 1.0 qml/AnswerPanel.qml
+InputBar 1.0 qml/InputBar.qml
+SessionStatus 1.0 qml/SessionStatus.qml
+TutorialStepper 1.0 qml/TutorialStepper.qml
+SettingsPanel 1.0 qml/SettingsPanel.qml
+depends QtQuick
+

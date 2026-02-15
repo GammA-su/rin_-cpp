@@ -1,0 +1,4 @@
+set(__QT_DEPLOY_TARGET_test_filesystem_reader_FILE /home/alpahos/1to/rin_cpp/build/tests/test_filesystem_reader)
+set(__QT_DEPLOY_TARGET_test_filesystem_reader_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_kaori_FILE /home/alpahos/1to/rin_cpp/build/kaori)
+set(__QT_DEPLOY_TARGET_kaori_TYPE EXECUTABLE)

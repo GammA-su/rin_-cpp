@@ -1,0 +1,33 @@
+{
+    "classes": [
+        {
+            "className": "HealthReminderService",
+            "lineNumber": 7,
+            "object": true,
+            "qualifiedClassName": "HealthReminderService",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "message",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 16,
+                    "name": "reminderTriggered",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "HealthReminderService.h",
+    "outputRevision": 69
+}

@@ -1,0 +1,11 @@
+/home/alpahos/1to/rin_cpp/build/kaori_autogen/include/../36A7VMLXJR/moc_ClickThrough.cpp.json
+/home/alpahos/1to/rin_cpp/build/kaori_autogen/include/../36A7VMLXJR/moc_WindowDetector.cpp.json
+/home/alpahos/1to/rin_cpp/build/kaori_autogen/include/../6NCFGKZLQE/moc_ScreenCaptureService.cpp.json
+/home/alpahos/1to/rin_cpp/build/kaori_autogen/include/../73DDQZXW6J/moc_SidecarBridge.cpp.json
+/home/alpahos/1to/rin_cpp/build/kaori_autogen/include/../F43WJJHJFQ/moc_FileSystemReader.cpp.json
+/home/alpahos/1to/rin_cpp/build/kaori_autogen/include/../GQ6NBGVJMG/moc_HealthReminderService.cpp.json
+/home/alpahos/1to/rin_cpp/build/kaori_autogen/include/../ICMTUFM33F/moc_SettingsManager.cpp.json
+/home/alpahos/1to/rin_cpp/build/kaori_autogen/include/../NNGSYZYP4R/moc_ClipboardMonitor.cpp.json
+/home/alpahos/1to/rin_cpp/build/kaori_autogen/include/../NNGSYZYP4R/moc_HotkeyManager.cpp.json
+/home/alpahos/1to/rin_cpp/build/kaori_autogen/include/../PO2R7MZETR/moc_LLMHttpClient.cpp.json
+/home/alpahos/1to/rin_cpp/build/kaori_autogen/include/../UVLADIE3JM/moc_AppController.cpp.json

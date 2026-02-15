@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/alpahos/1to/rin_cpp/build/cmake_install.cmake",
+		"/home/alpahos/1to/rin_cpp/build/tests/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

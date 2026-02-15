@@ -1,0 +1,13 @@
+<RCC>
+  <qresource prefix="/qt/qml/Kaori/">
+    <file alias="qml/Main.qml">/home/alpahos/1to/rin_cpp/qml/Main.qml</file>
+    <file alias="qml/CharacterView.qml">/home/alpahos/1to/rin_cpp/qml/CharacterView.qml</file>
+    <file alias="qml/AnnotationCanvas.qml">/home/alpahos/1to/rin_cpp/qml/AnnotationCanvas.qml</file>
+    <file alias="qml/AnswerPanel.qml">/home/alpahos/1to/rin_cpp/qml/AnswerPanel.qml</file>
+    <file alias="qml/InputBar.qml">/home/alpahos/1to/rin_cpp/qml/InputBar.qml</file>
+    <file alias="qml/SessionStatus.qml">/home/alpahos/1to/rin_cpp/qml/SessionStatus.qml</file>
+    <file alias="qml/TutorialStepper.qml">/home/alpahos/1to/rin_cpp/qml/TutorialStepper.qml</file>
+    <file alias="qml/SettingsPanel.qml">/home/alpahos/1to/rin_cpp/qml/SettingsPanel.qml</file>
+  </qresource>
+</RCC>
+

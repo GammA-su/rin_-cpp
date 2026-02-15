@@ -1,0 +1,14 @@
+--resource
+/home/alpahos/1to/rin_cpp/build/.qt/rcc/qmake_Kaori.qrc
+--resource
+/home/alpahos/1to/rin_cpp/build/.qt/rcc/kaori_raw_qml_0.qrc
+--resource
+/home/alpahos/1to/rin_cpp/build/.qt/rcc/kaori_raw_res_0.qrc
+/qt/qml/Kaori/qml/Main.qml
+/qt/qml/Kaori/qml/CharacterView.qml
+/qt/qml/Kaori/qml/AnnotationCanvas.qml
+/qt/qml/Kaori/qml/AnswerPanel.qml
+/qt/qml/Kaori/qml/InputBar.qml
+/qt/qml/Kaori/qml/SessionStatus.qml
+/qt/qml/Kaori/qml/TutorialStepper.qml
+/qt/qml/Kaori/qml/SettingsPanel.qml

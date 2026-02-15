@@ -1,0 +1,34 @@
+{
+    "classes": [
+        {
+            "className": "WindowDetector",
+            "lineNumber": 19,
+            "methods": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 24,
+                    "name": "getActiveWindow",
+                    "returnType": "WindowInfo"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 25,
+                    "name": "getActiveWindowMap",
+                    "returnType": "QVariantMap"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "WindowDetector",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "WindowDetector.h",
+    "outputRevision": 69
+}
