@@ -1,0 +1,8 @@
+# Minimal scaffold sidecar has no third-party dependency.
+# Add multimodal stack packages here for production:
+# openai
+# anthropic
+# ollama
+# lancedb
+# sentence-transformers
+# pillow
